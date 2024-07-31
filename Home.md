@@ -14,13 +14,13 @@ Conformance is determined by executing the Redfish Interop Validator with the ap
 
 # Charter
 
-:* [https://docs.google.com/document/d/1z784-5sDd62IoqF1rJOl63NeNGidVVXdZvlT8XUyibI/edit?usp=sharing Proposal for forming profile workstream] (March 2023)
+[Proposal for forming profile workstream](https://docs.google.com/document/d/1z784-5sDd62IoqF1rJOl63NeNGidVVXdZvlT8XUyibI) (March 2023)
 
-==Workstream Channel==
+# Workstream Channel
 
 * This workstream uses the same channel as the Hardware Management Project
- * [https://ocp-all.groups.io/g/OCP-HWmgt Email]
- * [https://ocp-all.groups.io/g/OCP-HWmgt/calendar Meeting Calendar]
+ * [Email](https://ocp-all.groups.io/g/OCP-HWmgt)
+ * [Meeting Calendar](https://ocp-all.groups.io/g/OCP-HWmgt/calendar)
 
 # Usage Guides and the Manageability Profiles
 
@@ -99,23 +99,27 @@ A Manageability Profile can be read by the [https://drive.google.com/file/d/1R05
 | [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackManager/OCPRackManagerController.v1_1_0.json profile]
 |}
 
-==Get Involved==
+# Get Involved
 
-:* Submit or comment on Github issues and submit pull request
-:* Request a management use case
-:* Participate in a discussion on the mailing list
-:* Attend the monthly meeting (first Tuesday)
+* Submit or comment on Github issues and submit pull request
+* Request a management use case
+* Participate in a discussion on the mailing list
+* Attend the monthly meeting (first Tuesday)
 
-==Meetings Agenda, Minutes, Recording==
+# Meetings Agenda, Minutes, Recording
 
-:* Meetings - [https://docs.google.com/document/d/1v1LkAq60ToqDm6tHq7WSCvTt00yXhdbIbccOk9EcXt8 Agendas and Minutes]
-::* Standing Agenda
-:::* Review GitHub pull requests
-:::* Review GitHub issues
+* Meetings - [Agenda & Minutes](https://docs.google.com/document/d/1v1LkAq60ToqDm6tHq7WSCvTt00yXhdbIbccOk9EcXt8)
+  * Standing Agenda
+    * Review GitHub pull requests
+    * Review GitHub issues
 
-==Recordings from Past Calls==
+# Recordings from Past Calls
 
-* Feb 6, 2024 ([https://www.youtube.com/watch?v=Sq8siRAUci0 Recording])
+* Jul 2, 2024 - [Recording](https://drive.google.com/file/d/1pdgDK4y7Le9y16t9J3ahrLkvZiZ-2XQ-)
+* Jun 4, 2024 - Meeting cancelled
+* May 7, 2024 - [Recording](https://drive.google.com/file/d/1jcMGuS8pONa_5aXQfJ8W8sG5yKbUYwVo)
+* Apr 2, 2024 - [Recording](https://drive.google.com/file/d/1e6PhL0qhGFnim8eC1IfZ2DRudFkpPoxf)
+* Feb 6, 2024 - [Recording](https://www.youtube.com/watch?v=Sq8siRAUci0)
 * Jan 9, 2024 ([https://www.youtube.com/watch?v=OLM9r_A6O-o Recording]) - [https://drive.google.com/file/d/115YDhoKFUQCiAa7a1ns5OPllAZHv0oAO Profile release process]
 * Dec 5, 2023 ([https://www.youtube.com/watch?v=ufyxbP4NAyM Recording])
 * Nov 7, 2023 ([https://www.youtube.com/watch?v=Wa_2xbvVLkg Recording])
