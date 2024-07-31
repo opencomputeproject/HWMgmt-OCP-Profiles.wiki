@@ -1,14 +1,12 @@
 # Welcome
 
-Welcome to the Manageability Profile Workstream - a workstream within the OCP Hardware Management Project. This Workstream is open to the public and welcomes all those interested.
+Welcome to the Manageability Profile Workstream.  This workstream is within the OCP Hardware Management Project and is open to the public.
 
 Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
 # OCP Manageability Profiles
 
-Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy the [https://www.opencompute.org/sp/product-recognition-program Supplier Checklist]. 
-
-The checklist specifies conformance to OCP profiles applicable to that platform.
+Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy the [https://www.opencompute.org/sp/product-recognition-program Supplier Checklist]. The checklist specifies conformance to OCP profiles applicable to that platform.
 
 Conformance is determined by executing the Redfish Interop Validator with the appropriate profile and including the output file in the product contribution. The [https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT Redfish Conformance Test Suite] includes the Redfish Interop Validator.
 
