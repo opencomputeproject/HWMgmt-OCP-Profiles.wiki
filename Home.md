@@ -4,7 +4,7 @@ Welcome to the Manageability Profile Workstream - a workstream within the OCP Ha
 
 Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
-==OCP Manageability Profiles==
+# OCP Manageability Profiles
 
 Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy the [https://www.opencompute.org/sp/product-recognition-program Supplier Checklist]. 
 
@@ -12,17 +12,17 @@ The checklist specifies conformance to OCP profiles applicable to that platform.
 
 Conformance is determined by executing the Redfish Interop Validator with the appropriate profile and including the output file in the product contribution. The [https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT Redfish Conformance Test Suite] includes the Redfish Interop Validator.
 
-==Charter==
+# Charter
 
 :* [https://docs.google.com/document/d/1z784-5sDd62IoqF1rJOl63NeNGidVVXdZvlT8XUyibI/edit?usp=sharing Proposal for forming profile workstream] (March 2023)
 
 ==Workstream Channel==
 
-:* This workstream uses the same channel as the Hardware Management Project
-::* [https://ocp-all.groups.io/g/OCP-HWmgt Email]
-::* [https://ocp-all.groups.io/g/OCP-HWmgt/calendar Meeting Calendar]
+* This workstream uses the same channel as the Hardware Management Project
+ * [https://ocp-all.groups.io/g/OCP-HWmgt Email]
+ * [https://ocp-all.groups.io/g/OCP-HWmgt/calendar Meeting Calendar]
 
-==Usage Guides and the Manageability Profiles==
+# Usage Guides and the Manageability Profiles
 
 A Manageability Profiles is associated with an Usage Guide. The process for updating profiles in described in this [https://drive.google.com/file/d/15ttqujtULmtMV8bPmFo54vvt7RYFTizT presentation].
 
