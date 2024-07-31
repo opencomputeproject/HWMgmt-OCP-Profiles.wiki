@@ -1,4 +1,4 @@
-#Welcome
+# Welcome
 
 Welcome to the Manageability Profile Workstream - a workstream within the OCP Hardware Management Project. This Workstream is open to the public and welcomes all those interested.
 
