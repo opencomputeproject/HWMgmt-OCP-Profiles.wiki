@@ -1,30 +1,128 @@
-# Profile versioning
+[[File:OCP-hardware-management-v1-17a3x.png|right]]
+==Welcome==
 
-The versioning of a profile uses the syntax Major.Minor.Errata
-* An increment of the Major revision signifies that a pre-existing requirement has changed, thereby breaking backward compatibility
-* An increment of the Minor revision signifies that the change has added incremental requirements, but pre-existing requirements have not changed
-* An increment of Errata revision signifies that no requirements have changed (use to handle typo's etc.)
+Welcome to the Manageability Profile Workstream - a workstream within the OCP Hardware Management Project. This Workstream is open to the public and welcomes all those interested.
 
-# Github Process for repository
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
-Issue is Opened – initial submittal
-* Community clarifies issue via comments. Comments can be made individually or during a meeting. Comments may include guidance for the solution.
-* Community will accept/approve or reject the issue. The issue shall be labeled as 'approved', or 'wontfix'.
-* The issue may be labeled as 'duplicate', 'bug', 'enhancement', 'documentation'
-* Someone volunteers to resolve the issue
+==OCP Manageability Profiles==
 
-Assignee forks the repository
-* Assignee makes a pull request. The issue # will be in the pull request comments
-* When the pull request is ready to be merged, the PR shall be labeled 'Ready to Review'
+Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy the [https://www.opencompute.org/sp/product-recognition-program Supplier Checklist]. 
 
-Pull Request - ‘ready to review'
-* Reviewers are assigned to verify or test the PR.
-* Once verified by a reviewer, a comment will be added. Once all the verifications are complete, the PR is labeled “verified” by the reviewers.
-* Community discusses and approves the pull request. TSC arbitrates any disputes. Once approved, the PR shall be label 'Approved to Merge'
-* Project leadership merges the pull request
+The checklist specifies conformance to OCP profiles applicable to that platform.
 
-# Profile and Usage Guide Process
+Conformance is determined by executing the Redfish Interop Validator with the appropriate profile and including the output file in the product contribution. The [https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT Redfish Conformance Test Suite] includes the Redfish Interop Validator.
 
-The usage guide corresponds to a profile and is the document which is reviewed by the community and approved by the OCP Incubation Committee.
-* Errata changes generally do not require an update to the Usage Guide
-* Minor and Major changes do require an update to the Usage Guide.  Hence, the Usage Guide changes should be reviewed and approved before the corresponding usage guide is updated.
+==Charter==
+
+:* [https://docs.google.com/document/d/1z784-5sDd62IoqF1rJOl63NeNGidVVXdZvlT8XUyibI/edit?usp=sharing Proposal for forming profile workstream] (March 2023)
+
+==Workstream Channel==
+
+:* This workstream uses the same channel as the Hardware Management Project
+::* [https://ocp-all.groups.io/g/OCP-HWmgt Email]
+::* [https://ocp-all.groups.io/g/OCP-HWmgt/calendar Meeting Calendar]
+
+==Usage Guides and the Manageability Profiles==
+
+A Manageability Profiles is associated with an Usage Guide. The process for updating profiles in described in this [https://drive.google.com/file/d/15ttqujtULmtMV8bPmFo54vvt7RYFTizT presentation].
+
+When the IC approves the Usage Guide, it approves the corresponding Manageability Profile.  The Usage Guide is posted on the Contribution database, and the Manageability Profile is posted to the top folder of the [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles OCP Interop Profile repository]. In folders below the top level are drafts and should be considered work-in-progress.
+
+A Manageability Profile can be read by the [https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT/view?usp=sharing Redfish Interop Validator], which will test an implementation for conformance to the profile.  The semantics of the Manageability profile file are specified in the '''[https://www.dmtf.org/sites/default/files/standards/documents/DSP0272_1.6.0.pdf Redfish Interoperability Profile Specification]'''.
+
+{| class="wikitable"
+|+ style="text-align: left" | Work-in-Progress documents
+|-
+! Document
+! Version
+! Date of draft
+! License
+! GitHub PR
+|-
+| [https://drive.google.com/file/d/143LLqryZapTvWw30OZh4etuWJwdEvLb2/view?usp=sharing Usage Guide for Baseline Hardware Management]
+| v1.1.0
+| June 2023
+| CC
+| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/pull/50/files#diff-9a911b2bab050a3369d46a09050fe4da3567714c4ac35e56d5d9e9f540cd7a33 #50]
+|-
+| Usage Guide for Power Shelf Management
+| v1.0.0
+| Oct 2023
+| CC
+| TBD
+|-
+| Usage Guide for Ethernet Switch Management
+| v1.0.0
+| Oct 2023
+| CC
+| TBD
+|-
+| Usage Guide for Server Management
+| v1.1.0
+| TBD
+| CC
+| TBD
+|}
+
+{| class="wikitable"
+|+ style="text-align: left" | Approved documents
+|-
+! Document
+! Version
+! Date
+! License
+| Profile
+|-
+| [https://www.opencompute.org/documents/usage-guide-for-baseline-hw-mgmt-api-v1-0-1-final-pdf Usage Guide for Baseline Hardware Management Profile]
+| v1.0.1
+| 2021
+| CC
+| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCPBaselineHardwareManagement.v1_0_1.json profile]
+|-
+|-
+| [https://www.opencompute.org/documents/openrmc-1-0-0-usageguide-final-b-1-pdf Usage Guide for OpenRMC Northbound Profile (rack manager)]
+| v1.0.0
+| 2021
+| CC
+| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCPRackManagerController.v1_0_2.json profile]
+|-
+| [https://drive.google.com/file/d/16Z8FvsHM1aD3rqGVPpouxH14-SNF3qgj Usage Guide for Server Hardware Management Profile]
+| v1.0.0
+| 2021
+| CC
+| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCPServerHardwareManagement.v1_0_0.json profile]
+|-
+| [https://drive.google.com/file/d/1tK-DS8BUAFRXrcVSje3XsIaRyYsnn_ju Usage Guide for OpenRMC Northbound Profile (rack manager)]
+| v1.1.0
+| Aug 2023
+| CC
+| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackManager/OCPRackManagerController.v1_1_0.json profile]
+|}
+
+==Get Involved==
+
+:* Submit or comment on Github issues and submit pull request
+:* Request a management use case
+:* Participate in a discussion on the mailing list
+:* Attend the monthly meeting (first Tuesday)
+
+==Meetings Agenda, Minutes, Recording==
+
+:* Meetings - [https://docs.google.com/document/d/1v1LkAq60ToqDm6tHq7WSCvTt00yXhdbIbccOk9EcXt8 Agendas and Minutes]
+::* Standing Agenda
+:::* Review GitHub pull requests
+:::* Review GitHub issues
+
+==Recordings from Past Calls==
+
+* Feb 6, 2024 ([https://www.youtube.com/watch?v=Sq8siRAUci0 Recording])
+* Jan 9, 2024 ([https://www.youtube.com/watch?v=OLM9r_A6O-o Recording]) - [https://drive.google.com/file/d/115YDhoKFUQCiAa7a1ns5OPllAZHv0oAO Profile release process]
+* Dec 5, 2023 ([https://www.youtube.com/watch?v=ufyxbP4NAyM Recording])
+* Nov 7, 2023 ([https://www.youtube.com/watch?v=Wa_2xbvVLkg Recording])
+* Oct 3, 2023 ([https://www.youtube.com/watch?v=OVqEjcv8DiI Recording])
+* Sept 5, 2023 - Meeting cancelled for lack of attendees - day after US holiday
+* Aug 1, 2023 ([https://www.youtube.com/watch?v=ODarcNMnxDw Recording]) - [https://drive.google.com/file/d/1_HLBJOvuvwtJBwP5PF4KrvShzYDStPVV Ethernet Switch Mgmt Usage Guide]
+* July, 4, 2023 - No Meeting - US holiday 
+* June 6, 2023 ([https://www.youtube.com/watch?v=WN8M5NBIctc Recording]) - [https://drive.google.com/file/d/1gVaEInlaMZ6Z9phw0HYJXUC2cn3EnrR3 Baseline Mgmt v1.1 Usage Guide]
+* May 2, 2023 ([https://www.youtube.com/watch?v=oqycfGRoN8I Recording]) - [https://drive.google.com/file/d/15ttqujtULmtMV8bPmFo54vvt7RYFTizT Profile update process]
