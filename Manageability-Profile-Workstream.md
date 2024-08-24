@@ -118,8 +118,8 @@ A Manageability Profile can be read by the [https://drive.google.com/file/d/1R05
 * May 7, 2024 - [Recording](https://drive.google.com/file/d/1jcMGuS8pONa_5aXQfJ8W8sG5yKbUYwVo)
 * Apr 2, 2024 - [Recording](https://drive.google.com/file/d/1e6PhL0qhGFnim8eC1IfZ2DRudFkpPoxf)
 * Feb 6, 2024 - [Recording](https://www.youtube.com/watch?v=Sq8siRAUci0)
-* Jan 9, 2024 ([https://www.youtube.com/watch?v=OLM9r_A6O-o Recording]) - [https://drive.google.com/file/d/115YDhoKFUQCiAa7a1ns5OPllAZHv0oAO Profile release process]
-* Dec 5, 2023 ([https://www.youtube.com/watch?v=ufyxbP4NAyM Recording])
+* Jan 9, 2024 - [Recording](https://www.youtube.com/watch?v=OLM9r_A6O-o) - [Profile release process](https://drive.google.com/file/d/115YDhoKFUQCiAa7a1ns5OPllAZHv0oAO)
+* Dec 5, 2023 - [Recording](https://www.youtube.com/watch?v=ufyxbP4NAyM)
 * Nov 7, 2023 ([https://www.youtube.com/watch?v=Wa_2xbvVLkg Recording])
 * Oct 3, 2023 ([https://www.youtube.com/watch?v=OVqEjcv8DiI Recording])
 * Sept 5, 2023 - Meeting cancelled for lack of attendees - day after US holiday
