@@ -120,10 +120,10 @@ A Manageability Profile can be read by the [https://drive.google.com/file/d/1R05
 * Feb 6, 2024 - [Recording](https://www.youtube.com/watch?v=Sq8siRAUci0)
 * Jan 9, 2024 - [Recording](https://www.youtube.com/watch?v=OLM9r_A6O-o) - [Profile release process](https://drive.google.com/file/d/115YDhoKFUQCiAa7a1ns5OPllAZHv0oAO)
 * Dec 5, 2023 - [Recording](https://www.youtube.com/watch?v=ufyxbP4NAyM)
-* Nov 7, 2023 ([https://www.youtube.com/watch?v=Wa_2xbvVLkg Recording])
-* Oct 3, 2023 ([https://www.youtube.com/watch?v=OVqEjcv8DiI Recording])
+* Nov 7, 2023 - [Recording](https://www.youtube.com/watch?v=Wa_2xbvVLkg)
+* Oct 3, 2023 - [Recording](https://www.youtube.com/watch?v=OVqEjcv8DiI)
 * Sept 5, 2023 - Meeting cancelled for lack of attendees - day after US holiday
-* Aug 1, 2023 ([https://www.youtube.com/watch?v=ODarcNMnxDw Recording]) - [https://drive.google.com/file/d/1_HLBJOvuvwtJBwP5PF4KrvShzYDStPVV Ethernet Switch Mgmt Usage Guide]
+* Aug 1, 2023 - [Recording](https://www.youtube.com/watch?v=ODarcNMnxDw Recording) - [Ethernet Switch Mgmt Usage Guide](https://drive.google.com/file/d/1_HLBJOvuvwtJBwP5PF4KrvShzYDStPVV)
 * July, 4, 2023 - No Meeting - US holiday 
-* June 6, 2023 ([https://www.youtube.com/watch?v=WN8M5NBIctc Recording]) - [https://drive.google.com/file/d/1gVaEInlaMZ6Z9phw0HYJXUC2cn3EnrR3 Baseline Mgmt v1.1 Usage Guide]
-* May 2, 2023 ([https://www.youtube.com/watch?v=oqycfGRoN8I Recording]) - [https://drive.google.com/file/d/15ttqujtULmtMV8bPmFo54vvt7RYFTizT Profile update process]
+* June 6, 2023 [Recording](https://www.youtube.com/watch?v=WN8M5NBIctc) - [Baseline Mgmt v1.1 Usage Guide](https://drive.google.com/file/d/1gVaEInlaMZ6Z9phw0HYJXUC2cn3EnrR3)
+* May 2, 2023 - [Recording](https://www.youtube.com/watch?v=oqycfGRoN8I) - [Profile update process](https://drive.google.com/file/d/15ttqujtULmtMV8bPmFo54vvt7RYFTizT)
