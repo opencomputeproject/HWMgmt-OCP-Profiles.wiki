@@ -26,76 +26,51 @@ A Manageability Profiles is associated with an Usage Guide. The process for upda
 
 When the IC approves the Usage Guide, it approves the corresponding Manageability Profile.  The Usage Guide is posted on the Contribution database, and the Manageability Profile is posted to the top folder of the [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles OCP Interop Profile repository]. In folders below the top level are drafts and should be considered work-in-progress.
 
-A Manageability Profile can be read by the [https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT/view?usp=sharing Redfish Interop Validator], which will test an implementation for conformance to the profile.  The semantics of the Manageability profile file are specified in the '''[https://www.dmtf.org/sites/default/files/standards/documents/DSP0272_1.6.0.pdf Redfish Interoperability Profile Specification]'''.
+A Manageability Profile can be read by the [Redfish Interop Validator](https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT), which will test an implementation for conformance to the profile.  The semantics of the Manageability profile file are specified in the [Redfish Interoperability Profile Specification](https://www.dmtf.org/sites/default/files/standards/documents/DSP0272_1.6.0.pdf).
 
-{| class="wikitable"
-|+ style="text-align: left" | Work-in-Progress documents
-|-
-! Document
-! Version
-! Date of draft
-! License
-! GitHub PR
-|-
-| [https://drive.google.com/file/d/143LLqryZapTvWw30OZh4etuWJwdEvLb2/view?usp=sharing Usage Guide for Baseline Hardware Management]
-| v1.1.0
-| June 2023
-| CC
-| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/pull/50/files#diff-9a911b2bab050a3369d46a09050fe4da3567714c4ac35e56d5d9e9f540cd7a33 #50]
-|-
-| Usage Guide for Power Shelf Management
-| v1.0.0
-| Oct 2023
-| CC
-| TBD
-|-
-| Usage Guide for Ethernet Switch Management
-| v1.0.0
-| Oct 2023
-| CC
-| TBD
-|-
-| Usage Guide for Server Management
-| v1.1.0
-| TBD
-| CC
-| TBD
-|}
+In the tables below:
+* **Contributed** means the usage guide can be found in the [Contribution Database](https://www.opencompute.org/contributions).  (Search for the term Usage)
+* **Released** means the profile can be found at the top level of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
+* **Draft** means the usage guide or profile can be found in a subfolder of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
+* **Work-in-progess** means the usage guide or profile can found in a branch of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
+* **TBD** means no version usage guide or profile currently exists
 
-{| class="wikitable"
-|+ style="text-align: left" | Approved documents
-|-
-! Document
-! Version
-! Date
-! License
-| Profile
-|-
-| [https://www.opencompute.org/documents/usage-guide-for-baseline-hw-mgmt-api-v1-0-1-final-pdf Usage Guide for Baseline Hardware Management Profile]
-| v1.0.1
-| 2021
-| CC
-| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCPBaselineHardwareManagement.v1_0_1.json profile]
-|-
-|-
-| [https://www.opencompute.org/documents/openrmc-1-0-0-usageguide-final-b-1-pdf Usage Guide for OpenRMC Northbound Profile (rack manager)]
-| v1.0.0
-| 2021
-| CC
-| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCPRackManagerController.v1_0_2.json profile]
-|-
-| [https://drive.google.com/file/d/16Z8FvsHM1aD3rqGVPpouxH14-SNF3qgj Usage Guide for Server Hardware Management Profile]
-| v1.0.0
-| 2021
-| CC
-| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCPServerHardwareManagement.v1_0_0.json profile]
-|-
-| [https://drive.google.com/file/d/1tK-DS8BUAFRXrcVSje3XsIaRyYsnn_ju Usage Guide for OpenRMC Northbound Profile (rack manager)]
-| v1.1.0
-| Aug 2023
-| CC
-| [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackManager/OCPRackManagerController.v1_1_0.json profile]
-|}
+## Platform level Profiles
+| **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
+| :---                  | :-----------   | :---	       | :---            |
+| Baseline Hardware Management | v1.0.1 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/usage-guide-for-baseline-hw-mgmt-api-v1-0-1-final-pdf) |
+| Baseline Hardware Management | v1.1.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/HWMgmt/OCPBaselineHardwareManagement.v1_1_0.json) | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/HWMgmt/DSPOCP_1.1.0.pdf)
+| Server Management | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/usage-guide-server-hw-mgmt-profile-v1-0-0final-pdf-1)
+| Rack Management | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/openrmc-1-0-0-usageguide-final-b-1-pdf) |
+| Rack Management | v1.1.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/openrmc-usageguide-r1-1-draft0-6-1-1-pdf) |
+
+## Component Level Profiles
+| **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
+| :---                  | :-----------   | :---	       | :---            |
+| Redfish Service Baseline | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/HWMgmt/baseline-service-config.json) | Draft
+| Component Baseline | v1.0.0 | [WIP](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/comp-baseline) | WIP
+| GPU Management | v0.9.1 | Draft | [WIP](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | TBD
+| Power Shelf Management | v1.0.0 | Draft | Draft |
+| Rack PDU Management | v1.0.0 | Draft | Draft |
+
+## Liquid Cooling Profiles
+
+| **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
+| :---                  | :-----------   | :---	       | :---            |
+| Liquid Cooling Baseline | v1.0.0 | Draft | Draft |
+| CDU Management | v1.0.0 | Draft | Draft |
+
+## Sustainability Profile
+| **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
+| :---                  | :-----------   | :---	       | :---            |
+| Sustainability Management | v1.0.0 | Draft | Draft  |
+
+
+
+
+
+
+
 
 # Get Involved
 
