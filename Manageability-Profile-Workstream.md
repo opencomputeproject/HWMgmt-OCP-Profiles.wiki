@@ -31,8 +31,8 @@ A Manageability Profile can be read by the [Redfish Interop Validator](https://d
 In the tables below:
 * **Contributed** means the usage guide can be found in the [Contribution Database](https://www.opencompute.org/contributions).  (Search for the term Usage)
 * **Released** means the profile can be found at the top level of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
-* **Draft** means the usage guide or profile can be found in a subfolder of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
-* **Work-in-progess** means the usage guide or profile can found in a branch of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
+* **Draft** means the usage guide or profile can be found in a subfolder of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles). Feel free to test the profile and file any issues and pull requests.
+* **WIP** means the usage guide or profile is still work-in-progress and can found in a branch of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles). The profiles may not be runnable.  Feel free to file issues and pull requests.
 * **TBD** means no version usage guide or profile currently exists
 
 ## Platform level Profiles
@@ -49,8 +49,8 @@ In the tables below:
 | :---                  | :-----------   | :---	       | :---            |
 | Redfish Service Baseline | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/HWMgmt/baseline-service-config.json) | Draft
 | Component Baseline | v1.0.0 | [WIP](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/comp-baseline) | WIP
-| GPU Management | v0.9.1 | Draft | [WIP](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | TBD
-| Power Shelf Management | v1.0.0 | Draft | Draft |
+| GPU Management | v0.9.1 | [WIP](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | TBD
+| Power Shelf Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPPowerShelfManagement.v1_0_0.json) | Draft |
 | Rack PDU Management | v1.0.0 | Draft | Draft |
 
 ## Liquid Cooling Profiles
@@ -63,7 +63,7 @@ In the tables below:
 ## Sustainability Profile
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
-| Sustainability Management | v1.0.0 | Draft | Draft  |
+| Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | Draft  |
 
 
 
