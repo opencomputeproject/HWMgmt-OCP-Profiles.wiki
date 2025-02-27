@@ -88,6 +88,7 @@ In the tables below:
 
 # Recordings from Past Calls
 
+* Feb 4, 2025 - [Recording](https://drive.google.com/file/d/1AddR8B84AaYD1Thjy57U0bumZIo9zqd8)
 * Jan 7, 2025 - [Recording](https://drive.google.com/file/d/1kvz6AWmZ3zXVisMccWAZlmhlJdxnwM19)
 * Sep 3, 2024 - [Recording](https://drive.google.com/file/d/1QX4dVc2jSpPuJkYpWTxr290BNEswMDsl)
 * Aug 8, 2024 - [Recording](https://drive.google.com/file/d/1A9Ga7vhtMSew3-GtvPVJyTJsJNXGTOPC)
