@@ -88,6 +88,9 @@ In the tables below:
 
 # Recordings from Past Calls
 
+* Jan 7, 2025 - [Recording](https://drive.google.com/file/d/1kvz6AWmZ3zXVisMccWAZlmhlJdxnwM19)
+* Sep 3, 2024 - [Recording](https://drive.google.com/file/d/1QX4dVc2jSpPuJkYpWTxr290BNEswMDsl)
+* Aug 8, 2024 - [Recording](https://drive.google.com/file/d/1A9Ga7vhtMSew3-GtvPVJyTJsJNXGTOPC)
 * Jul 2, 2024 - [Recording](https://drive.google.com/file/d/1pdgDK4y7Le9y16t9J3ahrLkvZiZ-2XQ-)
 * Jun 4, 2024 - Meeting cancelled
 * May 7, 2024 - [Recording](https://drive.google.com/file/d/1jcMGuS8pONa_5aXQfJ8W8sG5yKbUYwVo)
