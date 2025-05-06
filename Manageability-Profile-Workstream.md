@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the Manageability Profile Workstream, within the OCP Hardware Management Project.  This workstream is open to the OCP community.
+Welcome to the Manageability Profile Workstream.  This workstream is open to the OCP community.
 
 Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
@@ -88,6 +88,7 @@ In the tables below:
 
 # Recordings from Past Calls
 
+* May 6, 2025 - [Recording](https://drive.google.com/drive/folders/1PIelpW0mq9tWMp2dOQDixK3N_q_iXZrc)
 * Feb 4, 2025 - [Recording](https://drive.google.com/file/d/1AddR8B84AaYD1Thjy57U0bumZIo9zqd8)
 * Jan 7, 2025 - [Recording](https://drive.google.com/file/d/1kvz6AWmZ3zXVisMccWAZlmhlJdxnwM19)
 * Sep 3, 2024 - [Recording](https://drive.google.com/file/d/1QX4dVc2jSpPuJkYpWTxr290BNEswMDsl)
