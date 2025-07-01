@@ -1,14 +1,14 @@
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. These documents can be found at [OCP Policies](http://www.opencompute.org/about/ocp-policies).  If you have any questions please contact OCP.
+
 # Welcome
 
-Welcome to the Manageability Profile Workstream.  This workstream is open to the OCP community.
-
-Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+Welcome to the Profile Workstream with the Hardware Management Project.  This workstream is open to the OCP community.
 
 # OCP Manageability Profiles
 
-Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy the [https://www.opencompute.org/sp/product-recognition-program Supplier Checklist]. The checklist specifies conformance to OCP profiles applicable to that platform.
+Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy the [Supplier Checklist](https://www.opencompute.org/sp/product-recognition-program). The checklist specifies the OCP manageability profile to which a platform must conform.
 
-Conformance is determined by executing the Redfish Interop Validator with the appropriate profile and including the output file in the product contribution. The [https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT Redfish Conformance Test Suite] includes the Redfish Interop Validator.
+Conformance is determined by executing the Redfish Interop Validator with the appropriate profile and including the output file in the product contribution. The [Redfish Conformance Test Suite](https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT) includes the [Redfish Interop Validator](https://github.com/DMTF/Redfish-Interop-Validator)
 
 # Charter
 The Profile workstream is chartered to develop profiles (March 2023), including
