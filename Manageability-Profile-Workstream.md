@@ -11,14 +11,33 @@ Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy 
 Conformance is determined by executing the Redfish Interop Validator with the appropriate profile and including the output file in the product contribution. The [https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT Redfish Conformance Test Suite] includes the Redfish Interop Validator.
 
 # Charter
+The Profile workstream is chartered to develop profiles (March 2023), including
+* The Baseline Profile
+* The Server Profile - in conjunction with OCP Server Project
 
-[Proposal for forming profile workstream](https://docs.google.com/document/d/1z784-5sDd62IoqF1rJOl63NeNGidVVXdZvlT8XUyibI) (March 2023)
+Some profile are developed by other workstreams
+* The rack manager profile is owned by the OpenRMC-DM subproject
+* The liquid cooling profiles are owned by the Hardware Mgmt for Liquid Cooling (HWLC) workstream within the OCP Cooling Environments Project
+* The sustainability profile is owned by the Sustainability Project
 
-# Workstream Channel
+# Get Involved
 
-* This workstream uses the same channel as the Hardware Management Project
- * [Email](https://ocp-all.groups.io/g/OCP-HWmgt)
- * [Meeting Calendar](https://ocp-all.groups.io/g/OCP-HWmgt/calendar)
+* Participate in a discussion on the mailing list
+* Attend the monthly meeting (first Tuesday)
+* Submit or comment on Github issues and submit pull request
+
+## Mail-list
+
+This workstream uses the same channel as the Hardware Management Project - [Email](https://ocp-all.groups.io/g/OCP-HWmgt)
+
+## Meetings Agenda, Minutes, Recording
+
+* Meetings - [Agenda & Minutes](https://docs.google.com/document/d/1v1LkAq60ToqDm6tHq7WSCvTt00yXhdbIbccOk9EcXt8)
+    * [Meeting Calendar](https://ocp-all.groups.io/g/OCP-HWmgt/calendar)
+* Standing Agenda
+    * Review GitHub pull requests
+    * Review GitHub issues
+* Meeting recordings are available at the bottom of this page
 
 # Usage Guides and the Manageability Profiles
 
@@ -64,27 +83,6 @@ In the tables below:
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
 | Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | Draft  |
-
-
-
-
-
-
-
-
-# Get Involved
-
-* Submit or comment on Github issues and submit pull request
-* Request a management use case
-* Participate in a discussion on the mailing list
-* Attend the monthly meeting (first Tuesday)
-
-# Meetings Agenda, Minutes, Recording
-
-* Meetings - [Agenda & Minutes](https://docs.google.com/document/d/1v1LkAq60ToqDm6tHq7WSCvTt00yXhdbIbccOk9EcXt8)
-  * Standing Agenda
-    * Review GitHub pull requests
-    * Review GitHub issues
 
 # Recordings from Past Calls
 
