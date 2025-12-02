@@ -32,7 +32,7 @@ This workstream uses the same channel as the Hardware Management Project - [Emai
 
 ## Meetings Agenda, Minutes, Recording
 
-* Meetings - [Agenda & Minutes](https://docs.google.com/document/d/1v1LkAq60ToqDm6tHq7WSCvTt00yXhdbIbccOk9EcXt8)
+* Meetings - [Agenda & Minutes](https://docs.google.com/document/d/1D76RVKpxnESffcSnzB2gTYVfubll246GESB5KkLjReQ)
     * [Meeting Calendar](https://ocp-all.groups.io/g/OCP-HWmgt/calendar)
 * Standing Agenda
     * Review GitHub pull requests
