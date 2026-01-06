@@ -86,7 +86,7 @@ In the tables below:
 
 # Recordings from Past Calls
 6, 2026
-* Jan 6, 2026 - [Recording](https://drive.google.com/file/d/1UIIGK7rBihLeXLl7xESfzgzhJzPZdaIw) - [Redfish Model of DC-SCM](https://docs.google.com/presentation/d/18UJIUZC5ZaOuF_rN4-f9nNp85NiJUCMZ)
+* Jan 6, 2026 - [Recording](https://drive.google.com/file/d/1UIIGK7rBihLeXLl7xESfzgzhJzPZdaIw) - [Redfish Model for DC-SCM](https://docs.google.com/presentation/d/18UJIUZC5ZaOuF_rN4-f9nNp85NiJUCMZ)
 * Dec 2, 2025 - [Recording](https://drive.google.com/file/d/1ib9bmwHcZkEiguqvd-q1Am-qfvGVl-hG)
 * Nov 4, 2025 - [Recording](https://drive.google.com/file/d/1E0U1_NjsA6Y3kQjsuBixSd9x0YrS4ajf)
 * Aug 5, 2025 - [Recording](https://drive.google.com/file/d/15E_egeQw9BgsmbxmnNoz4XL2gGccO_Ys)
