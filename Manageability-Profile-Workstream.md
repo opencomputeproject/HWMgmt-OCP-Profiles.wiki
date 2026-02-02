@@ -11,14 +11,14 @@ Products seeking OCP-Accepted and OCP-Inspired Certification Marks must satisfy 
 Conformance is determined by executing the Redfish Interop Validator with the appropriate profile and including the output file in the product contribution. The [Redfish Conformance Test Suite](https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT) includes the [Redfish Interop Validator](https://github.com/DMTF/Redfish-Interop-Validator)
 
 # Charter
-The Profile workstream is chartered to develop profiles (March 2023), including
-* The Baseline Profile
-* The Server Profile - in conjunction with OCP Server Project
-
-Some profile are developed by other workstreams
+The Profile workstream is chartered to publish OCP manageability profiles exposed by OCP platforms and components via the Redfish interface. Some profiles are developed in collaboration with other workstreams, since those workstreams have the subject matter expertise.
+* The server profile - in conjunction with OCP Server Project
 * The rack manager profile is owned by the OpenRMC-DM subproject
 * The liquid cooling profiles are owned by the Hardware Mgmt for Liquid Cooling (HWLC) workstream within the OCP Cooling Environments Project
 * The sustainability profile is owned by the Sustainability Project
+
+The profile hierarchy (Jan 2026)
+![](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/docs/Profile%20Hierarchy.jpg)
 
 # Get Involved
 
