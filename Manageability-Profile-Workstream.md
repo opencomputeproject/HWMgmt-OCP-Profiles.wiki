@@ -48,41 +48,50 @@ When the IC approves the Usage Guide, it approves the corresponding Manageabilit
 A Manageability Profile can be read by the [Redfish Interop Validator](https://drive.google.com/file/d/1R05H0LaqG9DmTDJdMGhKkLckpwIfeONT), which will test an implementation for conformance to the profile.  The semantics of the Manageability profile file are specified in the [Redfish Interoperability Profile Specification](https://www.dmtf.org/sites/default/files/standards/documents/DSP0272_1.6.0.pdf).
 
 In the tables below:
-* **Contributed** means the usage guide can be found in the [Contribution Database](https://www.opencompute.org/contributions).  (Search for the term Usage)
+* **Contributed** means the usage guide can be found in the [Contribution Database](https://www.opencompute.org/contributions).
 * **Released** means the profile can be found at the top level of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
-* **Draft** means the usage guide or profile can be found in a subfolder of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles). Feel free to test the profile and file any issues and pull requests.
-* **WIP** means the usage guide or profile is still work-in-progress and can found in a branch of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles). The profiles may not be runnable.  Feel free to file issues and pull requests.
-* **TBD** means no version usage guide or profile currently exists
+* **Draft** means the file is in a subfolder of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles). 
+* **WIP** means the file is in a branch. The profile may or may not be runnable.
+
+Regardless of the state of a file, feel free to utilize the profile/document, and file any issues.
 
 ## Platform level Profiles
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
 | Baseline Hardware Management | v1.0.1 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/usage-guide-for-baseline-hw-mgmt-api-v1-0-1-final-pdf) |
-| Baseline Hardware Management | v1.1.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/HWMgmt/OCPBaselineHardwareManagement.v1_1_0.json) | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/HWMgmt/DSPOCP_1.1.0.pdf)
+| Baseline Hardware Management | v1.0.2 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) |     |
+| Baseline Hardware Management | v1.1.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/usageguide-baseline-1-1-0-final-pdf) |
+| Baseline Hardware Management | v1.1.1 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) |     |
 | Server Management | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/usage-guide-server-hw-mgmt-profile-v1-0-0final-pdf-1)
 | Rack Management | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/openrmc-1-0-0-usageguide-final-b-1-pdf) |
 | Rack Management | v1.1.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles) | [Contributed](https://www.opencompute.org/documents/openrmc-usageguide-r1-1-draft0-6-1-1-pdf) |
+| Redfish Service Baseline | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCPServiceBaseline.v1_0_0.json) | [Contributed](https://www.opencompute.org/documents/usageguide-servicebaseline-1-0-0-final-pdf)
 
-## Component Level Profiles
+## On-platform Component Profiles
+| **Management Domain** | **Version**    | **Profile** | **Usage Guide** | **Reference Guide** |
+| :---                  | :-----------   | :---	       | :---            | :---                |
+| Component Baseline Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/comp-baseline) | WIP |   |
+| Ethernet NIC Management | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCP_NIC.v1_0_0.json) | [Contributed](https://www.opencompute.org/documents/usageguide-ethernetnic-1-0-0-final-pdf) | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/EthernetNIC/ProfileRefGuide-EthernetNIC_v1_0_0.pdf) |
+| GPU Management | v0.9.1 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | WIP |   |
+
+## Power Devices Profiles
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
-| Redfish Service Baseline | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/HWMgmt/baseline-service-config.json) | Draft
-| Component Baseline | v1.0.0 | [WIP](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/comp-baseline) | WIP
-| GPU Management | v0.9.1 | [WIP](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | TBD
-| Power Shelf Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPPowerShelfManagement.v1_0_0.json) | Draft |
-| Rack PDU Management | v1.0.0 | Draft | Draft |
+| Power Shelf Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPPowerShelfManagement.v1_0_0.json) | WIP |
+| Rack PDU Management| v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPRackPDU.v1_0_0.json) | WIP|
 
-## Liquid Cooling Profiles
+## Liquid Cooling Devices Profiles
 
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
-| Liquid Cooling Baseline | v1.0.0 | Draft | Draft |
-| CDU Management | v1.0.0 | Draft | Draft |
+| Liquid Cooling Baseline Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPLiquidCoolingBaseline.v1_0_0.json) | WIP |
+| Cooling Distribution Unit Management| v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPCoolantDistributionUnit.v1_0_0.json) | WIP |
+| Rear Door Heat Exchanger Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPRearDoorHeatExchanger.v1_0_0.json) | WIP
 
 ## Sustainability Profile
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
-| Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | Draft  |
+| Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | WIP |
 
 # Recordings from Past Calls
 * May 4, 2026 - [Recording](https://drive.google.com/file/d/1L_v7GgmhMc9IcxA_sf0m8_w90pdavVks)
