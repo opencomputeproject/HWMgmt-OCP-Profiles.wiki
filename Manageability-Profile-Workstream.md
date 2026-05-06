@@ -52,6 +52,7 @@ In the tables below:
 * **Released** means the profile can be found at the top level of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles)
 * **Draft** means the file is in a subfolder of the [Profile repository](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles). 
 * **WIP** means the file is in a branch. The profile may or may not be runnable.
+* **Plan** means the document is still in plan.
 
 Regardless of the state of a file, feel free to utilize the profile/document, and file any issues.
 
@@ -70,28 +71,28 @@ Regardless of the state of a file, feel free to utilize the profile/document, an
 ## On-platform Component Profiles
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** | **Reference Guide** |
 | :---                  | :-----------   | :---	       | :---            | :---                |
-| Component Baseline Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/comp-baseline) | WIP |   |
+| Component Baseline Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/comp-baseline) | Plan |   |
 | Ethernet NIC Management | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCP_NIC.v1_0_0.json) | [Contributed](https://www.opencompute.org/documents/usageguide-ethernetnic-1-0-0-final-pdf) | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/EthernetNIC/ProfileRefGuide-EthernetNIC_v1_0_0.pdf) |
-| GPU Management | v0.9.1 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | WIP |   |
+| GPU Management | v0.9.1 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | Plan |   |
 
 ## Power Devices Profiles
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
-| Power Shelf Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPPowerShelfManagement.v1_0_0.json) | WIP |
-| Rack PDU Management| v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPRackPDU.v1_0_0.json) | WIP|
+| Power Shelf Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPPowerShelfManagement.v1_0_0.json) | Plan |
+| Rack PDU Management| v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPRackPDU.v1_0_0.json) | Plan |
 
 ## Liquid Cooling Devices Profiles
 
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
-| Liquid Cooling Baseline Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPLiquidCoolingBaseline.v1_0_0.json) | WIP |
-| Cooling Distribution Unit Management| v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPCoolantDistributionUnit.v1_0_0.json) | WIP |
-| Rear Door Heat Exchanger Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPRearDoorHeatExchanger.v1_0_0.json) | WIP
+| Liquid Cooling Baseline Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPLiquidCoolingBaseline.v1_0_0.json) | Plan |
+| Cooling Distribution Unit Management| v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPCoolantDistributionUnit.v1_0_0.json) | Plan |
+| Rear Door Heat Exchanger Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/LiquidCooling/OCPRearDoorHeatExchanger.v1_0_0.json) | Plan |
 
 ## Sustainability Profile
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
-| Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | WIP |
+| Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | Plan |
 
 # Recordings from Past Calls
 * May 4, 2026 - [Recording](https://drive.google.com/file/d/1L_v7GgmhMc9IcxA_sf0m8_w90pdavVks)
