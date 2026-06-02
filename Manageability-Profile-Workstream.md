@@ -75,13 +75,13 @@ Regardless of the state of a file, feel free to utilize the profile/document, an
 | Ethernet NIC Management | v1.0.0 | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/OCP_NIC.v1_0_0.json) | [Contributed](https://www.opencompute.org/documents/usageguide-ethernetnic-1-0-0-final-pdf) | [Released](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/EthernetNIC/ProfileRefGuide-EthernetNIC_v1_0_0.pdf) |
 | GPU Management | v0.9.1 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/gpu/OCPGPUManaagement.v0_9_1.json) | Plan |   |
 
-## Power Devices Profiles
+## Power Equipment Profiles
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
 | Power Shelf Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPPowerShelfManagement.v1_0_0.json) | Plan |
 | Rack PDU Management| v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/RackAndPower/OCPRackPDU.v1_0_0.json) | Plan |
 
-## Liquid Cooling Devices Profiles
+## Liquid Cooling Equipment Profiles
 
 | **Management Domain** | **Version**    | **Profile** | **Usage Guide** |
 | :---                  | :-----------   | :---	       | :---            |
