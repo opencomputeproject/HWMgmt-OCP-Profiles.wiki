@@ -95,6 +95,7 @@ Regardless of the state of a file, feel free to utilize the profile/document, an
 | Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | Plan |
 
 # Recordings from Past Calls
+* Jun 2, 2026 - [Recording](https://drive.google.com/file/d/1UOfIu-EkxBgk3KJdrZBNeGkNinT_Qu7r)
 * May 4, 2026 - [Recording](https://drive.google.com/file/d/1L_v7GgmhMc9IcxA_sf0m8_w90pdavVks)
 * Apr 7, 2026 - Meeting cancelled
 * Mar 3, 2026 - Meeting cancelled
