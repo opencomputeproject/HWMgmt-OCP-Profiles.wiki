@@ -95,7 +95,7 @@ Regardless of the state of a file, feel free to utilize the profile/document, an
 | Sustainability Management | v1.0.0 | [Draft](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/blob/master/Sustainability/OCP-Sustainability-Profile.v1_0_0.json) | Plan |
 
 # Recordings from Past Calls
-The meeting recordings (since Jan 2024) are available in the [Manageability Profile Playlist](https://www.youtube.com/playlist?list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG)
+The meeting recordings are available in the [Manageability Profile Playlist](https://www.youtube.com/playlist?list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG) (since Mar 2024)
 
 * Aug 4, 2026 - [Recording](https://www.youtube.com/watch?v=MTKfaF_HNKw&list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG&index=23)
 * Jul 7, 2026 - [Recording](https://www.youtube.com/watch?v=hZbuSH5SsLY)
