@@ -97,7 +97,7 @@ Regardless of the state of a file, feel free to utilize the profile/document, an
 # Recordings from Past Calls
 Some of the meeting recordings are available in the [Manageability Profile Playlist](https://www.youtube.com/playlist?list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG) (since Mar 2024)
 
-* Sep 1, 2026 - [Recording]{https://drive.google.com/file/d/1vbCZODMY13XcNnjlMxXR_2T0CimZOebv)
+* Sep 1, 2026 - [Recording](https://drive.google.com/file/d/1vbCZODMY13XcNnjlMxXR_2T0CimZOebv)
 * Aug 4, 2026 - [Recording](https://www.youtube.com/watch?v=MTKfaF_HNKw&list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG&index=23)
 * Jul 7, 2026 - [Recording](https://www.youtube.com/watch?v=hZbuSH5SsLY)
 * Jun 2, 2026 - [Recording](https://drive.google.com/file/d/1UOfIu-EkxBgk3KJdrZBNeGkNinT_Qu7r)
