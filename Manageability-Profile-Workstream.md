@@ -97,11 +97,12 @@ Regardless of the state of a file, feel free to utilize the profile/document, an
 # Recordings from Past Calls
 Some of the meeting recordings are available in the [Manageability Profile Playlist](https://www.youtube.com/playlist?list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG) (since Mar 2024)
 
-* Sep 1, 2026 - [Recording](https://drive.google.com/file/d/1vbCZODMY13XcNnjlMxXR_2T0CimZOebv)
-* Aug 4, 2026 - [Recording](https://www.youtube.com/watch?v=MTKfaF_HNKw&list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG&index=23)
-* Jul 7, 2026 - [Recording](https://www.youtube.com/watch?v=hZbuSH5SsLY)
-* Jun 2, 2026 - [Recording](https://drive.google.com/file/d/1UOfIu-EkxBgk3KJdrZBNeGkNinT_Qu7r)
-* May 4, 2026 - [Recording](https://drive.google.com/file/d/1L_v7GgmhMc9IcxA_sf0m8_w90pdavVks)
+* Oct 5, 2026 - [Recording](https://youtu.be/f7bFPuez7Rk?si=YZa-1hs2KFK5iMou) - very short meeting
+* Sep 1, 2026 - [Recording](https://youtu.be/l633RunJiEE?si=W6F89U0J9XPCZPYt)
+* Aug 4, 2026 - [Recording](https://youtu.be/MTKfaF_HNKw?si=O-cWw35ohCDYy4j4)
+* Jul 7, 2026 - [Recording](https://youtu.be/hZbuSH5SsLY?si=1m0s49j3bxYYebOq)
+* Jun 2, 2026 - [Recording](https://youtu.be/ez6s_aD-c0Q?si=i5OaFlzH5XYkZ-qx)
+* May 4, 2026 - [Recording](https://youtu.be/edD2iSVDy0g?si=aRQbSZiROKRyqtQ4)
 * Apr 7, 2026 - Meeting cancelled
 * Mar 3, 2026 - Meeting cancelled
 * Feb 3, 2026 - [Recording](https://drive.google.com/file/d/1ecUWz6HxGlwPz3QlEYXQsYPKze5waGH2)
