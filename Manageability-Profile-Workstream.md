@@ -97,6 +97,7 @@ Regardless of the state of a file, feel free to utilize the profile/document, an
 # Recordings from Past Calls
 Some of the meeting recordings are available in the [Manageability Profile Playlist](https://www.youtube.com/playlist?list=PLAG-eekRQBSj9zu5hkboiyb9irBUJKYtG) (since Mar 2024)
 
+* Dec 1, 2026 - [Recording](https://youtu.be/gFWQz6RCTVc?si=_J6lHjhrhGEKSzrO)
 * Nov 3, 2026 - [Recording](https://youtu.be/fu140FuIrBM?si=JK1NU7VW5M6aWHYr)
 * Oct 5, 2026 - [Recording](https://youtu.be/f7bFPuez7Rk?si=YZa-1hs2KFK5iMou) - very short meeting
 * Sep 1, 2026 - [Recording](https://youtu.be/l633RunJiEE?si=W6F89U0J9XPCZPYt)
